@@ -5,6 +5,7 @@ export default defineConfig({
   title: "Evolinox",
   description: "My Website about me",
   lang: 'en-US',
+  appearance: 'force-dark',
   themeConfig: {
     search: {
       provider: 'local'
