@@ -27,7 +27,18 @@ export default defineConfig({
             collapsed: false,
             items: [
               { text: 'Railtrack', link: '/projects/railtrack'},
-              { text: 'ZDE', link: '/projects/zde'}
+              { text: 'ZDE', link: '/projects/zde'},
+              {
+                text: 'Modding',
+                collapsed: true,
+                items: [
+                  { text: 'BR 193 BOXX', link: '/projects/modding/vectron_boxx'},
+                  //{ text: 'BR 193 Scandinavia', link: '/projects/modding/vectron_scandinavia'},
+                  { text: 'BR 193 Camera', link: '/projects/modding/vectron_camera'}
+                  //{ text: 'ATC-2 System', link: '/projects/modding/atc2'},
+                  //{ text: 'Zmigrod Scenarios', link: '/projects/modding/zmigrodtc'}
+                ]
+              }
             ]
           }
         ]
