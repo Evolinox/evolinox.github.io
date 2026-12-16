@@ -3,12 +3,9 @@
 layout: home
 
 hero:
-  name: "Hej!"
-  tagline: "On this Page, you will find all Informations about my projects!"
-  image:
-    src: https://avatars.githubusercontent.com/u/72224389?v=4
-    class: logo
-    alt: Evolinox Avatar
+  name: Evolinox
+  text: Welcome to my documentations!
+  tagline: Docs for various open source projects on my Git. Arduino, Mods, Apps...
 
 features:
   - title: Railtrack
