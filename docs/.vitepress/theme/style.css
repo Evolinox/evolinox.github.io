@@ -29,3 +29,31 @@ img, video {
     height: auto;
     border-radius: 12px;
 }
+
+.VPNavBarTitle .logo {
+    display: none;
+}
+
+/* Blobatar in der Navbar */
+.vp-blobatar-logo {
+    width: 24px;
+    height: 24px;
+    margin-right: 8px;
+    flex-shrink: 0;
+}
+
+/* Großes Blobatar im Hero-Bereich der Startseite */
+.vp-blobatar-hero {
+    z-index: 2;
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    margin: 0 auto;
+}
+
+@media (min-width: 960px) {
+    .vp-blobatar-hero {
+        max-width: 320px;
+    }
+}
