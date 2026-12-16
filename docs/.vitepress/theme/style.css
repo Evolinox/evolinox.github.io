@@ -58,7 +58,7 @@ img, video {
     bottom: -20px;
     z-index: -1;
 
-    background-image: url('/assets/background.heic');
+    background-image: url('/background.heic');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;

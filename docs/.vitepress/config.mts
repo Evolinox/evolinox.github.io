@@ -51,9 +51,10 @@ export default defineConfig({
   head: [
     [
       'link',
-      { 
+      {
         rel: 'icon',
-        href: '/assets/favicon.png'
+        type: 'image/svg+xml',
+        href: '/favicon.svg'
       }
     ],
     [
@@ -62,7 +63,7 @@ export default defineConfig({
         rel: 'icon',
         type: 'image/png',
         sizes: '32x32',
-        href: '/assets/favicon.png'
+        href: '/favicon.png'
       }
     ],
     [
@@ -70,7 +71,7 @@ export default defineConfig({
       {
         rel: 'apple-touch-icon',
         sizes: '180x180',
-        href: '/assets/favicon.png'
+        href: '/apple-touch-icon.png'
       }
     ],
     [
