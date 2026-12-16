@@ -8,6 +8,7 @@
     "docs:preview": "vitepress preview docs"
   },
   "dependencies": {
+    "@blobatar/vue": "^2.7.0",
     "blobatar": "^2.7.0"
   }
 }
