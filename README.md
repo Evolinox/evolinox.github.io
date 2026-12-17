@@ -2,7 +2,7 @@
 
 <div align="center">
   <h1><a href="https://evolinox.github.io">evolinox.github.io</a></h1>
-  <hr />
+
   <img src="https://img.shields.io/github/last-commit/Evolinox/evolinox.github.io?label=Last%20Commit&logo=GitHub" alt="LatestCommit" />
   <img src="https://img.shields.io/github/languages/top/Evolinox/evolinox.github.io" alt="GitHub top language" />
   <img src="https://img.shields.io/github/repo-size/Evolinox/evolinox.github.io?label=Size&logo=GitHub" alt="RepoSize" />
