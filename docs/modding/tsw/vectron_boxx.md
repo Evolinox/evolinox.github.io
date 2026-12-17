@@ -11,7 +11,7 @@ This is a Mod for DTG's Train Sim World 5, which includes three new Vectron Loco
 
 All three Vectrons also got some neat Upgrades, including...
 
-- Fully [functional Cameras](/projects/modding/vectron_camera.md) with a lot of help from `@Foob`
+- Fully [functional Cameras](/modding/tsw/vectron_camera.md) with a lot of help from `@Foob`
 - EBuLa Subpages also with help from `@Foob`
 - SCMT Screen (MS IT) created by `@Mabitze`
 - A few more Audiolines supplied by `@Betjoin`

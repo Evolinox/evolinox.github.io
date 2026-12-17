@@ -16,4 +16,4 @@ All four Cameras are fully working with almost no impact on Performance
 
 ## Download
 
-As the Camera-Functionality requires modfications for each Model, you can only get them with specific Loco Mods like the [BR 193 BOXX](/projects/modding/vectron_boxx) Mod :)
+As the Camera-Functionality requires modfications for each Model, you can only get them with specific Loco Mods like the [BR 193 BOXX](/modding/tsw/vectron_boxx) Mod :)
