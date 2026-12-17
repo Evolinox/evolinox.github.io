@@ -55,7 +55,7 @@ export default defineConfig({
     ],
 
     footer: {
-      copyright: 'Copyright © 2026, <a href="https://github.com/Evolinox">Evolinox</a>'
+      copyright: 'Copyright © 2024-2026, <a href="https://github.com/Evolinox">Evolinox</a>'
     },
   },
 
