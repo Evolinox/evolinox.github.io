@@ -33,7 +33,3 @@ Required routes:
 - [Kinzigtalbahn](https://store.steampowered.com/app/2970810/Train_Sim_World_5_Frankfurt__Fulda_Kinzigtalbahn_Route_AddOn/)
 
 (Links will redirect you to their Steampage)
-
-## Download
-
-We don't offer a Download at the moment, but stay tuned for the future :)
