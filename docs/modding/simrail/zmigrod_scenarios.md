@@ -10,4 +10,3 @@ Scenario Collection to learn the Basics of Locomotives in SimRail
 - Learn how to start a Locomotive
 - Learn how to drive a Locomotive
 - Also includes ETCS runs for ED250 and ET25
-- 
