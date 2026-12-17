@@ -81,6 +81,11 @@ img, video {
     display: none;
 }
 
+.VPFooter {
+    background-color: transparent !important;
+    border-top: transparent !important;
+}
+
 /* Blobatar in der Navbar */
 .vp-blobatar-logo {
     width: 24px;
