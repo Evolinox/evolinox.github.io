@@ -5,6 +5,7 @@ export default defineConfig({
   title: "Evolinox",
   description: "My Website about me",
   lang: 'en-US',
+  appearance: 'force-dark',
   themeConfig: {
     search: {
       provider: 'local'
@@ -26,7 +27,18 @@ export default defineConfig({
             collapsed: false,
             items: [
               { text: 'Railtrack', link: '/projects/railtrack'},
-              { text: 'ZDE', link: '/projects/zde'}
+              { text: 'ZDE', link: '/projects/zde'},
+              {
+                text: 'Modding',
+                collapsed: true,
+                items: [
+                  { text: 'BR 193 BOXX', link: '/projects/modding/vectron_boxx'},
+                  //{ text: 'BR 193 Scandinavia', link: '/projects/modding/vectron_scandinavia'},
+                  { text: 'BR 193 Camera', link: '/projects/modding/vectron_camera'}
+                  //{ text: 'ATC-2 System', link: '/projects/modding/atc2'},
+                  //{ text: 'Zmigrod Scenarios', link: '/projects/modding/zmigrodtc'}
+                ]
+              }
             ]
           }
         ]
@@ -43,16 +55,17 @@ export default defineConfig({
     ],
 
     footer: {
-      copyright: 'Copyright © 2026, <a href="https://github.com/Evolinox">Evolinox</a>'
+      copyright: 'Copyright © 2024-2026, <a href="https://github.com/Evolinox">Evolinox</a>'
     },
   },
 
   head: [
     [
       'link',
-      { 
+      {
         rel: 'icon',
-        href: '/assets/favicon.png'
+        type: 'image/svg+xml',
+        href: '/favicon.svg'
       }
     ],
     [
@@ -61,7 +74,7 @@ export default defineConfig({
         rel: 'icon',
         type: 'image/png',
         sizes: '32x32',
-        href: '/assets/favicon.png'
+        href: '/favicon.png'
       }
     ],
     [
@@ -69,7 +82,7 @@ export default defineConfig({
       {
         rel: 'apple-touch-icon',
         sizes: '180x180',
-        href: '/assets/favicon.png'
+        href: '/apple-touch-icon.png'
       }
     ],
     [
