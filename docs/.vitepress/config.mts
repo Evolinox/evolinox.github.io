@@ -14,7 +14,7 @@ export default defineConfig({
     nav: [
       { text: 'Home', link: '/' },
       { text: 'Projects', link: '/projects/', activeMatch: '/projects/' },
-      { text: 'About', link: '/about/', activeMatch: '/about/' }
+      { text: 'Modding', link: '/modding/', activeMatch: '/modding/' }
     ],
 
     logo: 'https://avatars.githubusercontent.com/u/72224389?v=4',
@@ -22,29 +22,38 @@ export default defineConfig({
     sidebar: [
       {
         items: [
-          { text: 'Projects',
+          {
+            text: 'Projects',
             link: '/projects/',
             collapsed: false,
             items: [
               { text: 'Railtrack', link: '/projects/railtrack'},
               { text: 'ZDE', link: '/projects/zde'},
+            ]
+          },
+          {
+            text: 'Modding',
+            link: '/modding/',
+            collapsed: false,
+            items: [
               {
-                text: 'Modding',
+                text: 'Train Sim World',
+                collapsed: false,
+                items: [
+                  { text: 'BR 193 BOXX', link: '/modding/tsw/vectron_boxx'},
+                  { text: 'BR 193 Camera', link: '/modding/tsw/vectron_camera'}
+                ]
+              },
+              {
+                text: 'SimRail',
                 collapsed: true,
                 items: [
-                  { text: 'BR 193 BOXX', link: '/projects/modding/vectron_boxx'},
-                  //{ text: 'BR 193 Scandinavia', link: '/projects/modding/vectron_scandinavia'},
-                  { text: 'BR 193 Camera', link: '/projects/modding/vectron_camera'}
-                  //{ text: 'ATC-2 System', link: '/projects/modding/atc2'},
-                  //{ text: 'Zmigrod Scenarios', link: '/projects/modding/zmigrodtc'}
+                  { text: 'Zmigrod Testcenter Scenarios', link: '/modding/simrail/zmigrod_scenarios'},
                 ]
               }
             ]
           }
         ]
-      },
-      {
-        text: 'About Me', link: '/about/'
       }
     ],
 
