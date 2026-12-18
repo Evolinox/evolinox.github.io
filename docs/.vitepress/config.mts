@@ -27,6 +27,7 @@ export default defineConfig({
             link: '/projects/',
             collapsed: false,
             items: [
+              { text: 'Signal', link: '/projects/signal' },
               { text: 'Railtrack', link: '/projects/railtrack'},
               { text: 'ZDE', link: '/projects/zde'},
             ]
