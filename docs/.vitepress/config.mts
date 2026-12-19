@@ -27,9 +27,10 @@ export default defineConfig({
             link: '/projects/',
             collapsed: false,
             items: [
-              { text: 'Signal', link: '/projects/signal' },
               { text: 'Railtrack', link: '/projects/railtrack'},
-              { text: 'ZDE', link: '/projects/zde'},
+              { text: 'Rails', link: '/projects/rails' },
+              { text: 'Pixels', link: '/projects/pixels' },
+              { text: 'Signal', link: '/projects/signal' },
             ]
           },
           {
@@ -41,6 +42,7 @@ export default defineConfig({
                 text: 'Train Sim World',
                 collapsed: false,
                 items: [
+                  { text: 'Neckartal Timetable', link: '/modding/tsw/neckartalbahn'},
                   { text: 'BR 193 BOXX', link: '/modding/tsw/vectron_boxx'},
                   { text: 'BR 193 Camera', link: '/modding/tsw/vectron_camera'}
                 ]

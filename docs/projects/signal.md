@@ -1,9 +1,9 @@
 Signal
 =====
 
-![DBB H-V Signals](/assets/dbb_hv_signals.webp)
-
 **Signal** is a `C++` sketch for Arduino boards designed to simulate a H/V Signal from german federal railways (DBB).
+
+![DBB H-V Signals](/assets/dbb_hv_signals.webp)
 
 ## Features
 

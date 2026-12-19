@@ -1,10 +1,10 @@
 Railtrack
 =====
 
-![Railtrack Overview](/assets/railtrack.png)
-
 Tracking Trains made easy: Railtrack is a simple App, which implements [OpenRailwayMap](https://www.openrailwaymap.org) and certain APIs to fetch live locations of Railvehicles.
 Made with [Vue.js](https://vuejs.org/) and [Tauri](https://v2.tauri.app/)
+
+![Railtrack Overview](/assets/railtrack.png)
 
 ## Features
 
